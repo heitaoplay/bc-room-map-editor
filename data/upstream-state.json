@@ -2,20 +2,18 @@
   "upstream": {
     "repo": "https://gitgud.io/BondageProjects/Bondage-College.git",
     "branch": "master",
-    "commit": "7753d46b04527607e012db02561c288e4103eda1"
+    "commit": "09691f68a04288c041b21b03320c9326586d0a22"
   },
-  "mapTree": "54290b8b82881697f94aa89affe4a204becfe761",
+  "mapTree": "7d5ec6d53dcf99e7f98a5e52cbe1b2205ac746ae",
   "mapDataBlob": "4de4c553d4469fba46450d26781a7d48ec5ee6e5",
-  "syncedAt": "2026-11-26T02:24:03.752Z",
+  "syncedAt": "2026-11-29T00:47:33.151Z",
   "counts": {
     "tiles": 170,
     "objects": 373,
     "effects": 8,
-    "missingImages": 1
+    "missingImages": 0
   },
-  "missingImages": [
-    "Wall:SteelGray"
-  ],
+  "missingImages": [],
   "unreferencedUpstreamImages": [
     "Tiles/Floor/CarpetWhite.png",
     "Tiles/Fog/Full.png",
@@ -25,7 +23,6 @@
     "Tiles/Type/FloorExterior.png",
     "Tiles/Type/Wall.png",
     "Tiles/Type/Water.png",
-    "Tiles/Wall/SteelGary.png",
     "Tiles/WallEffect/0.png",
     "Tiles/WallEffect/1.png",
     "Tiles/WallEffect/10.png",
