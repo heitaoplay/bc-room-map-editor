@@ -2,11 +2,11 @@
   "upstream": {
     "repo": "https://gitgud.io/BondageProjects/Bondage-College.git",
     "branch": "master",
-    "commit": "09691f68a04288c041b21b03320c9326586d0a22"
+    "commit": "f542f1f10b02abe15cc302e13aa210f12f53902a"
   },
-  "mapTree": "7d5ec6d53dcf99e7f98a5e52cbe1b2205ac746ae",
+  "mapTree": "bfc2282d1068a96e8fd0d94d2b21c4242426dfb4",
   "mapDataBlob": "4de4c553d4469fba46450d26781a7d48ec5ee6e5",
-  "syncedAt": "2026-11-29T00:47:33.151Z",
+  "syncedAt": "2026-12-02T15:45:10.454Z",
   "counts": {
     "tiles": 170,
     "objects": 373,
@@ -225,6 +225,7 @@
     "Objects/FloorDecorationExpanding/CouckPinkSmall.png",
     "Objects/FloorDecorationExpanding/CouckPinkSmall_Fabric.png",
     "Objects/FloorDecorationExpanding/CouckPinkSmall_Legs.png",
+    "Objects/FloorDecorationExpanding/Railroad - Kopie.png",
     "Objects/FloorDecorationExpanding/Railroad.png",
     "Objects/FloorDecorationExpanding/RailroadEast.png",
     "Objects/FloorDecorationExpanding/RailroadEastWest.png",
