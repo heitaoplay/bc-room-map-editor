@@ -2,14 +2,14 @@
   "upstream": {
     "repo": "https://gitgud.io/BondageProjects/Bondage-College.git",
     "branch": "master",
-    "commit": "f542f1f10b02abe15cc302e13aa210f12f53902a"
+    "commit": "00fb9e20c30b40ab95477cdc486e80948bf76db1"
   },
-  "mapTree": "bfc2282d1068a96e8fd0d94d2b21c4242426dfb4",
-  "mapDataBlob": "4de4c553d4469fba46450d26781a7d48ec5ee6e5",
-  "syncedAt": "2026-12-02T15:45:10.454Z",
+  "mapTree": "b3fb7b5a883ba94489442602988da95f8ff5b121",
+  "mapDataBlob": "ff239442f8b58d6adc02efeca1824c6309c6c8ed",
+  "syncedAt": "2026-12-08T06:31:31.446Z",
   "counts": {
     "tiles": 170,
-    "objects": 373,
+    "objects": 374,
     "effects": 8,
     "missingImages": 0
   },
@@ -720,6 +720,8 @@
     "Objects/LivingRoom/FloorLamp_Shade.png",
     "Objects/LivingRoom/GenericFlag.png",
     "Objects/LivingRoom/JapaneseTable_Wood.png",
+    "Objects/LivingRoom/Kotatsu_Blanket.png",
+    "Objects/LivingRoom/Kotatsu_TableTop.png",
     "Objects/LivingRoom/ModernBookshelfLeft.png",
     "Objects/LivingRoom/ModernBookshelfLeft_Body.png",
     "Objects/LivingRoom/ModernBookshelfLeft_Decor.png",
