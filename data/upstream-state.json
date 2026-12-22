@@ -2,13 +2,13 @@
   "upstream": {
     "repo": "https://gitgud.io/BondageProjects/Bondage-College.git",
     "branch": "master",
-    "commit": "00fb9e20c30b40ab95477cdc486e80948bf76db1"
+    "commit": "c2fb4dc7afa50c4319cdbd47ce46625fad633d50"
   },
-  "mapTree": "b3fb7b5a883ba94489442602988da95f8ff5b121",
-  "mapDataBlob": "ff239442f8b58d6adc02efeca1824c6309c6c8ed",
-  "syncedAt": "2026-12-08T06:31:31.446Z",
+  "mapTree": "99aa9c2d6fb1e9f21d88f75c98fc60487150f7d4",
+  "mapDataBlob": "85e260f3b188acd56269d70753031ad327adf627",
+  "syncedAt": "2026-12-22T23:56:02.356Z",
   "counts": {
-    "tiles": 170,
+    "tiles": 182,
     "objects": 374,
     "effects": 8,
     "missingImages": 0
@@ -16,6 +16,9 @@
   "missingImages": [],
   "unreferencedUpstreamImages": [
     "Tiles/Floor/CarpetWhite.png",
+    "Tiles/Floor/NordicBraidedCorner.png",
+    "Tiles/Floor/NordicBraidedCross.png",
+    "Tiles/Floor/NordicBraidedTee.png",
     "Tiles/Fog/Full.png",
     "Tiles/Fog/Half.png",
     "Tiles/Fog/Orig.png",
